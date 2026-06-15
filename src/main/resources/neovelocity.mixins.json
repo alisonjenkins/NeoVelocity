@@ -4,7 +4,6 @@
     "package": "dev.g_ab.neovelocity.mixin",
     "compatibilityLevel": "${java}",
     "server": [
-        "ClientboundCommandsPacket$ArgumentNodeStubMixin",
         "ConnectionAccessorMixin",
         "ServerboundCustomQueryAnswerPacketMixin",
         "ServerHandshakePacketListenerImplMixin"
